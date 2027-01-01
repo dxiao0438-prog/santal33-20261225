@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Crafty Cookie — Mount Nebo, WV | Friday Pickup Bakery</title>
+<meta name="description" content="Custom cakes, cookie cakes, cake pops and rolls by Jennifer in Mount Nebo, West Virginia. Order on Bakesy, pick up Friday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Archivo:wght@400;600;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#241a12; --wood:#2e2015; --wood2:#3a2a1a; --chalk:#f5ecd9; --chalk-dim:#cdbfa3;
+  --jam:#b3382c; --jam-bright:#d94f3d; --honey:#e8a13a; --sage:#7d9b6a; --paper:#f7efdd;
+  --line:rgba(245,236,217,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--wood);color:var(--chalk);font-family:'Archivo',system-ui,sans-serif;line-height:1.55;
+  background-image:repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.28) 118px 120px),
+  linear-gradient(180deg,#332416,#241a12 60%,#1d140d);}
+img{display:block;max-width:100%}
+a{color:inherit}
+.hand{font-family:'Caveat',cursive}
+.mono{font-family:'Space Mono',monospace}
+
+/* ── top strip ─────────────────────────────── */
+.strip{background:var(--jam);color:#fff7ea;text-align:center;padding:.5rem 1rem;
+  font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.strip b{color:#ffd98a}
+
+/* ── hero: full-bleed photo wall, no left-text/right-image ── */
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:52vh 34vh;gap:6px;padding:6px}
+.hero-grid figure{position:relative;overflow:hidden;background:var(--wood2)}
+.hero-grid figure:first-child{grid-row:span 2}
+.hero-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.hero-grid figure:hover img{transform:scale(1.04)}
+.hero-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .7rem;
+  background:linear-gradient(transparent,rgba(20,12,6,.88));font-size:.82rem}
+.hero-grid figcaption .p{font-family:'Space Mono',monospace;color:var(--honey);font-weight:700}
+.hero-grid figcaption a{text-decoration:none}
+.hero-grid figcaption a:hover{text-decoration:underline}
+.ph-fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;
+  padding:1rem;font-family:'Caveat',cursive;font-size:1.6rem;color:var(--chalk-dim);
+  background:repeating-linear-gradient(45deg,#33261a 0 14px,#2c2014 14px 28px)}
+figure.broken img{display:none}
+figure.broken .ph-fallback{display:flex}
+.hero-title{position:absolute;inset:auto 0 0 0;pointer-events:none;padding:0 4vw 3.2vh;
+  background:linear-gradient(transparent 30%,rgba(18,11,5,.82))}
+.wordmark{font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.01em;
+  font-size:clamp(2.6rem,8.5vw,7rem);color:var(--paper);text-shadow:0 3px 24px rgba(0,0,0,.55)}
+.wordmark .the{display:block;font-family:'Caveat',cursive;text-transform:none;font-weight:700;
+  font-size:.42em;color:var(--honey);letter-spacing:0;margin-bottom:.1em}
+.hero-sub{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;margin-top:.8rem;
+  font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
+.hero-sub .dot{color:var(--jam-bright)}
+.btn{display:inline-block;pointer-events:auto;background:var(--jam);color:#fff7ea;text-decoration:none;
+  font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:.85rem;
+  padding:.85rem 1.5rem;border:2px solid #fff7ea;box-shadow:4px 4px 0 rgba(0,0,0,.45);transition:.15s}
+.btn:hover{background:var(--jam-bright);transform:translate(-1px,-1px);box-shadow:5px 5px 0 rgba(0,0,0,.45)}
+.btn.ghost{background:transparent;color:var(--chalk);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--chalk)}
+
+/* ── marquee ───────────────────────────────── */
+.marquee{border-block:2px solid var(--line);overflow:hidden;padding:.65rem 0;background:rgba(0,0,0,.25)}
+.marquee-track{display:flex;gap:2.5rem;width:max-content;animation:scroll 30s linear infinite;
+  font-family:'Space Mono',monospace;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.marquee-track span::after{content:"✦";color:var(--honey);margin-left:2.5rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ── sections ──────────────────────────────── */
+section{padding:4.5rem 4vw;max-width:1280px;margin:0 auto}
+.kicker{font-family:'Caveat',cursive;font-size:1.7rem;color:var(--honey);transform:rotate(-1.5deg);display:inline-block}
+h2{font-size:clamp(1.9rem,4.5vw,3.2rem);font-weight:900;text-transform:uppercase;line-height:1.02;margin:.2rem 0 1rem}
+.lede{max-width:62ch;color:var(--chalk-dim);font-size:1.05rem}
+
+/* Friday pickup board — the signature module */
+.board{background:#20261c;border:10px solid #4a3823;border-radius:6px;padding:2rem;
+  box-shadow:inset 0 0 60px rgba(0,0,0,.55),0 18px 40px rgba(0,0,0,.4);margin-top:2rem}
+.board h3{font-family:'Caveat',cursive;font-size:2.2rem;color:#fff;text-align:center}
+.board .sub{text-align:center;color:#b9c4a8;font-family:'Space Mono',monospace;font-size:.78rem;
+  letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.6rem}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem}
+.day{border:1.5px dashed rgba(255,255,255,.35);border-radius:4px;padding:.8rem .4rem;text-align:center;min-height:104px}
+.day .d{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#b9c4a8}
+.day .note{font-family:'Caveat',cursive;font-size:1.15rem;line-height:1.15;margin-top:.45rem;color:#e9e4d2}
+.day.friday{background:rgba(232,161,58,.14);border:2px solid var(--honey)}
+.day.friday .d{color:var(--honey);font-weight:700}
+.day.friday .note{color:#ffd98a;font-size:1.35rem}
+.day.closed{opacity:.55}
+.day.closed .note{color:#e08a7d}
+.board-foot{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:center;margin-top:1.6rem;
+  font-family:'Space Mono',monospace;font-size:.8rem;color:#d8dfc6;text-align:center}
+.countdown{text-align:center;margin-top:1.2rem;font-family:'Caveat',cursive;font-size:1.6rem;color:#fff}
+.countdown b{color:var(--honey)}
+
+/* chalk menu */
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 4rem;margin-top:1.5rem}
+.menu-cat{font-family:'Caveat',cursive;font-size:1.9rem;color:var(--honey);margin:1.8rem 0 .4rem}
+.menu-item{display:flex;align-items:baseline;gap:.6rem;padding:.55rem 0;border-bottom:1px dotted var(--line)}
+.menu-item .name{font-weight:600}
+.menu-item .dots{flex:1;border-bottom:2px dotted rgba(245,236,217,.35);transform:translateY(-4px)}
+.menu-item .price{font-family:'Space Mono',monospace;color:var(--honey);font-weight:700;white-space:nowrap}
+.menu-item a{text-decoration:none}
+.menu-item a:hover .name{color:#fff;text-decoration:underline}
+.menu-note{color:var(--chalk-dim);font-size:.9rem;margin-top:1.4rem;max-width:70ch}
+
+/* photo ledger (gallery) */
+.ledger{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-top:2rem}
+.ledger figure{position:relative;overflow:hidden;background:var(--wood2);min-height:220px}
+.ledger figure:nth-child(1){grid-column:span 7;min-height:380px}
+.ledger figure:nth-child(2){grid-column:span 5}
+.ledger figure:nth-child(3){grid-column:span 4}
+.ledger figure:nth-child(4){grid-column:span 4}
+.ledger figure:nth-child(5){grid-column:span 4}
+.ledger img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.ledger figure:hover img{transform:scale(1.05)}
+.ledger figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.8rem 1rem .8rem;z-index:2;
+  background:linear-gradient(transparent,rgba(20,12,6,.9));display:flex;justify-content:space-between;align-items:end;gap:1rem}
+.ledger .t{font-weight:800;text-transform:uppercase;font-size:.95rem}
+.ledger .p{font-family:'Space Mono',monospace;color:var(--honey);font-weight:700}
+.ledger .order{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+  border:1.5px solid var(--chalk);padding:.4rem .7rem;text-decoration:none;background:rgba(0,0,0,.35);white-space:nowrap}
+.ledger .order:hover{background:var(--jam);border-color:var(--jam)}
+
+/* about / rules */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.about p{color:var(--chalk-dim);margin-bottom:1rem;max-width:58ch}
+.about .sig{font-family:'Caveat',cursive;font-size:2rem;color:var(--paper)}
+.stats{display:flex;gap:2.2rem;margin-top:1.6rem;flex-wrap:wrap}
+.stat .n{font-size:2rem;font-weight:900;color:var(--honey)}
+.stat .l{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--chalk-dim)}
+.rules{list-style:none;border-top:2px solid var(--line)}
+.rules li{display:flex;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.rules .no{font-family:'Caveat',cursive;font-size:1.5rem;color:var(--jam-bright);line-height:1;min-width:1.6rem}
+.rules b{color:#fff}
+.rules span{color:var(--chalk-dim)}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:1rem 0}
+summary{cursor:pointer;font-weight:800;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--honey);font-size:1.3rem}
+details[open] summary::after{content:"–"}
+details p{color:var(--chalk-dim);margin-top:.6rem;max-width:68ch}
+
+/* footer */
+footer{border-top:2px solid var(--line);padding:3rem 4vw 2rem;background:rgba(0,0,0,.3)}
+.foot-grid{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:start}
+.foot-mark{font-weight:900;text-transform:uppercase;font-size:1.6rem;line-height:1}
+.foot-mark .hand{text-transform:none;color:var(--honey);font-size:1.1rem;display:block}
+.socials{display:flex;gap:.7rem;flex-wrap:wrap}
+.socials a{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+  border:1.5px solid var(--line);padding:.55rem .9rem;text-decoration:none}
+.socials a:hover{border-color:var(--honey);color:var(--honey)}
+.disclaimer{max-width:1280px;margin:2.2rem auto 0;padding-top:1.2rem;border-top:1px dashed var(--line);
+  font-size:.78rem;color:var(--chalk-dim);display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr 1fr;grid-template-rows:38vh 26vh 26vh}
+  .hero-grid figure:first-child{grid-column:span 2;grid-row:auto}
+  .menu-cols,.split{grid-template-columns:1fr}
+  .week{grid-template-columns:repeat(4,1fr)}
+  .ledger figure{grid-column:span 12!important;min-height:260px}
+  section{padding:3rem 5vw}
+  .board{padding:1.2rem .8rem}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">Now booking — <b>printed</b> sugar cookies only · decorated orders closed · pickup Fridays in Mount Nebo, WV</div>
+
+<header class="hero">
+  <div class="hero-grid" id="heroGrid"></div>
+  <div class="hero-title">
+    <h1 class="wordmark"><span class="the">the</span>Crafty Cookie</h1>
+    <div class="hero-sub">
+      <span>Mount Nebo · West Virginia</span><span class="dot">✦</span>
+      <span>Custom cakes &amp; cookies by Jennifer</span><span class="dot">✦</span>
+      <span>245 reviews on Bakesy</span>
+    </div>
+    <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem">
+      <a class="btn" href="https://bakesy.shop/b/the-crafty-cookie">Order on Bakesy</a>
+      <a class="btn ghost" href="#friday">How Friday pickup works</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<section id="friday">
+  <span class="kicker">one baker, one pickup day —</span>
+  <h2>The Friday Board</h2>
+  <p class="lede">Everything at The Crafty Cookie is baked to order and picked up in person — usually on Friday, because Saturday the oven rests. Book two weeks ahead, and your cake is on the board.</p>
+  <div class="board">
+    <h3>this week at the bakery</h3>
+    <div class="sub">Pickup only · No delivery, ever · Mount Nebo, WV</div>
+    <div class="week">
+      <div class="day"><div class="d">Mon</div><div class="note">orders in,<br>list gets long</div></div>
+      <div class="day"><div class="d">Tue</div><div class="note">doughs &amp;<br>fillings</div></div>
+      <div class="day"><div class="d">Wed</div><div class="note">baking<br>day</div></div>
+      <div class="day"><div class="d">Thu</div><div class="note">frosting &amp;<br>finishing</div></div>
+      <div class="day friday"><div class="d">Friday</div><div class="note">PICKUP DAY!<br>come get it</div></div>
+      <div class="day closed"><div class="d">Sat</div><div class="note">closed —<br>family day</div></div>
+      <div class="day closed"><div class="d">Sun</div><div class="note">closed</div></div>
+    </div>
+    <div class="countdown" id="countdown"></div>
+    <div class="board-foot">
+      <span>Order 2+ weeks ahead</span><span>·</span>
+      <span>Deposit within 48 hrs</span><span>·</span>
+      <span>Balance 1 week before pickup</span>
+    </div>
+  </div>
+</section>
+
+<section id="menu" style="padding-top:1rem">
+  <span class="kicker">written on the board, priced honest —</span>
+  <h2>The Menu</h2>
+  <p class="lede">Real prices from the Bakesy storefront. Tap any item with a photo below to order it there — Bakesy handles the booking, Jennifer handles the baking.</p>
+  <div class="menu-cols">
+    <div>
+      <div class="menu-cat">Cakes, by size</div>
+      <div class="menu-item"><span class="name">First Birthday Smash Cake · 4"</span><span class="dots"></span><span class="price">$35</span></div>
+      <div class="menu-item"><span class="name">6" Two Layer Heart Cake</span><span class="dots"></span><span class="price">$70</span></div>
+      <div class="menu-item"><span class="name">9×13 Single Layer Cake</span><span class="dots"></span><span class="price">$70</span></div>
+      <div class="menu-item"><span class="name">6" 3 Layers Decorated Cake</span><span class="dots"></span><span class="price">$75</span></div>
+      <div class="menu-item"><span class="name">Wedge Cake 16" · ~30 servings</span><span class="dots"></span><span class="price">$75</span></div>
+      <div class="menu-item"><span class="name">Chocolate Oreo Cake · 6"</span><span class="dots"></span><span class="price">$75</span></div>
+      <div class="menu-item"><span class="name">6" Vintage 3 Layer Heart Cake</span><span class="dots"></span><span class="price">$80</span></div>
+      <div class="menu-item"><span class="name">8" 3 Layer Decorated Cake</span><span class="dots"></span><span class="price">from $85</span></div>
+      <div class="menu-item"><span class="name">½ Sheet Cake, Single Layer</span><span class="dots"></span><span class="price">from $85</span></div>
+      <div class="menu-item"><span class="name">Lemon Blueberry Cake · 8"</span><span class="dots"></span><span class="price">$95</span></div>
+      <div class="menu-item"><span class="name">Full Sheet Cake, Single Layer</span><span class="dots"></span><span class="price">from $115</span></div>
+      <div class="menu-cat">Showpieces</div>
+      <div class="menu-item"><span class="name">6" Barrel Cake</span><span class="dots"></span><span class="price">$100</span></div>
+      <div class="menu-item"><span class="name">8" Barrel Cake</span><span class="dots"></span><span class="price">from $125</span></div>
+      <div class="menu-item"><span class="name">Two Tier Stacked Book Cake</span><span class="dots"></span><span class="price">$135</span></div>
+      <div class="menu-item"><span class="name">10" 3 Layer Cake</span><span class="dots"></span><span class="price">from $95</span></div>
+      <div class="menu-item"><span class="name">3 Tier Cake · 6, 8 &amp; 10"</span><span class="dots"></span><span class="price">from $285</span></div>
+    </div>
+    <div>
+      <div class="menu-cat">Cookies &amp; small things</div>
+      <div class="menu-item"><a href="https://bakesy.shop/b/the-crafty-cookie/products/12-in-cookie-cakes-1"><span class="name">12" Cookie Cakes</span></a><span class="dots"></span><span class="price">from $40</span></div>
+      <div class="menu-item"><span class="name">Number / Letter Cookie Cake</span><span class="dots"></span><span class="price">from $70</span></div>
+      <div class="menu-item"><span class="name">Custom Sugar Cookies · per dozen, 3 designs</span><span class="dots"></span><span class="price">$50</span></div>
+      <div class="menu-item"><a href="https://bakesy.shop/b/the-crafty-cookie/products/cake-pops-by-dozen"><span class="name">Cake Pops · per dozen</span></a><span class="dots"></span><span class="price">$38</span></div>
+      <div class="menu-item"><a href="https://bakesy.shop/b/the-crafty-cookie/products/biscoff-cookie-butter-cupcakes"><span class="name">Biscoff Cookie Butter Cupcakes</span></a><span class="dots"></span><span class="price">$45</span></div>
+      <div class="menu-item"><span class="name">Bento Boxes</span><span class="dots"></span><span class="price">from $55</span></div>
+      <div class="menu-cat">From the oven, by the dozen</div>
+      <div class="menu-item"><a href="https://bakesy.shop/b/the-crafty-cookie/products/cinnamon-rolls-by-dozen"><span class="name">Cinnamon Rolls · per dozen</span></a><span class="dots"></span><span class="price">$40</span></div>
+      <div class="menu-item"><a href="https://bakesy.shop/b/the-crafty-cookie/products/pepperoni-rolls-by-the-dozen"><span class="name">Pepperoni Rolls · per dozen</span></a><span class="dots"></span><span class="price">$48</span></div>
+      <p class="menu-note">Sugar cookie fine print, straight from the storefront: +$5 for 2 more designs per dozen, +$5 per dozen for complicated designs, +$10 per dozen for rush orders under 2 weeks, save $5 on 3 dozen or more. Note: decorated sugar cookie orders are closed — printed cookies only.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:1rem">
+  <span class="kicker">straight from Jennifer's camera roll —</span>
+  <h2>Fresh Out of the Oven</h2>
+  <div class="ledger" id="ledger"></div>
+</section>
+
+<section id="about" style="padding-top:1rem">
+  <div class="split">
+    <div class="about">
+      <span class="kicker">hi, I'm Jennifer —</span>
+      <h2>Mother, Wife, Mimi, Sugar Artist</h2>
+      <p>That's how Jennifer introduces herself on her Bakesy storefront — along with a love of travel, the outdoors, and baking for the people of Summersville and Mount Nebo, West Virginia.</p>
+      <p>From first-birthday smash cakes to three-tier wedding cakes, pepperoni rolls by the dozen to printed sugar cookies, everything is made to order in her home bakery and picked up in person. No delivery, no shortcuts — just a Friday pickup and a cake worth the drive.</p>
+      <p class="sig">— Jennifer, The Crafty Cookie</p>
+      <div class="stats">
+        <div class="stat"><div class="n">245</div><div class="l">Bakesy reviews</div></div>
+        <div class="stat"><div class="n">286</div><div class="l">Instagram followers</div></div>
+        <div class="stat"><div class="n">Fri</div><div class="l">Pickup day</div></div>
+      </div>
+    </div>
+    <div>
+      <span class="kicker">before you order —</span>
+      <h2 style="font-size:clamp(1.6rem,3.5vw,2.4rem)">House Rules</h2>
+      <ul class="rules">
+        <li><span class="no">1</span><span><b>Pickup only.</b> Everything must be picked up at The Crafty Cookie — no delivery, ever.</span></li>
+        <li><span class="no">2</span><span><b>Friday is pickup day.</b> Pickups are typically Friday; the bakery is not open Saturday.</span></li>
+        <li><span class="no">3</span><span><b>Book 2 weeks ahead.</b> Orders inside 2 weeks add a $10 rush fee.</span></li>
+        <li><span class="no">4</span><span><b>Deposit within 48 hours</b> or the order is automatically deleted; remaining balance is due 1 week before pickup.</span></li>
+        <li><span class="no">5</span><span><b>Deposits are non-refundable.</b> Credit card payments add 4%.</span></li>
+        <li><span class="no">6</span><span><b>Printed cookies only.</b> Decorated sugar cookie orders are no longer taken.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:1rem">
+  <span class="kicker">asked at the counter —</span>
+  <h2>Questions</h2>
+  <details><summary>How do I order?</summary><p>Ordering stays on Bakesy, where Jennifer manages her calendar and deposits. Pick your item on this page, tap through to its Bakesy product page, and book your date there.</p></details>
+  <details><summary>Do you deliver?</summary><p>No — everything is pickup only at The Crafty Cookie in the Mount Nebo / Summersville area, typically on Friday. The bakery is closed Saturday.</p></details>
+  <details><summary>How far ahead should I book?</summary><p>At least two weeks. Orders placed less than two weeks out carry a $10 rush fee, and sugar cookies add $10 per dozen for rush orders.</p></details>
+  <details><summary>How does payment work?</summary><p>A non-refundable deposit is due within 48 hours of ordering or the order is automatically deleted. The remaining balance is due one week before your pickup date. Credit card payments add 4%.</p></details>
+  <details><summary>Can I still get decorated sugar cookies?</summary><p>Decorated sugar cookie orders are closed — printed sugar cookies are what's on offer now, $50 per dozen for 3 designs.</p></details>
+  <div style="margin-top:2.2rem;display:flex;gap:.8rem;flex-wrap:wrap">
+    <a class="btn" href="https://bakesy.shop/b/the-crafty-cookie">See everything on Bakesy</a>
+    <a class="btn ghost" href="https://www.instagram.com/thecraftycokie72">Follow on Instagram</a>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-mark"><span class="hand">the</span>Crafty Cookie</div>
+      <p style="color:var(--chalk-dim);margin-top:.6rem;font-size:.92rem">Mount Nebo · Summersville, West Virginia<br>Pickup Fridays · Closed Saturday</p>
+    </div>
+    <div class="socials">
+      <a href="https://bakesy.shop/b/the-crafty-cookie">Bakesy Storefront</a>
+      <a href="https://www.instagram.com/thecraftycokie72">Instagram</a>
+      <a href="https://www.facebook.com/thecraftycookie72">Facebook</a>
+      <a href="https://www.tiktok.com/@thecraftycookie72">TikTok</a>
+    </div>
+  </div>
+  <div class="disclaimer">
+    <span>Unofficial design concept. Not affiliated with The Crafty Cookie.</span>
+    <span>Photos &amp; prices from the public Bakesy storefront, for demonstration only.</span>
+  </div>
+</footer>
+
+<script>
+var PRODUCTS=[
+ {name:'12" Cookie Cakes',price:'from $40',img:'https://static-production.bakesy.app/iwccirpe2k063eokekqgcqnet2ic',url:'https://bakesy.shop/b/the-crafty-cookie/products/12-in-cookie-cakes-1'},
+ {name:'Cake Pops · by the dozen',price:'$38',img:'https://static-production.bakesy.app/0f69jxbi7yv25f40qfj28afpqyxm',url:'https://bakesy.shop/b/the-crafty-cookie/products/cake-pops-by-dozen'},
+ {name:'Cinnamon Rolls · by the dozen',price:'$40',img:'https://static-production.bakesy.app/xkan2lh6dr1zye682slo02gw6m32',url:'https://bakesy.shop/b/the-crafty-cookie/products/cinnamon-rolls-by-dozen'},
+ {name:'Pepperoni Rolls · by the dozen',price:'$48',img:'https://static-production.bakesy.app/7y6unnk5hq6yny8y9yiu08pdfhok',url:'https://bakesy.shop/b/the-crafty-cookie/products/pepperoni-rolls-by-the-dozen'},
+ {name:'Biscoff Cookie Butter Cupcakes',price:'$45',img:'https://static-production.bakesy.app/lg61bacac4mar220poaypiwognnt',url:'https://bakesy.shop/b/the-crafty-cookie/products/biscoff-cookie-butter-cupcakes'}
+];
+function fig(p,hero){
+  var f=document.createElement('figure');
+  f.innerHTML='<img src="'+p.img+'" alt="'+p.name.replace(/"/g,'&quot;')+' — real photo from The Crafty Cookie on Bakesy" loading="'+(hero?'eager':'lazy')+'">'
+    +'<div class="ph-fallback">'+p.name+'<br><span style="font-size:1rem">photo on Bakesy →</span></div>'
+    +(hero
+      ?'<figcaption><a href="'+p.url+'">'+p.name+'</a> · <span class="p">'+p.price+'</span></figcaption>'
+      :'<figcaption><span><span class="t">'+p.name+'</span><br><span class="p">'+p.price+'</span></span><a class="order" href="'+p.url+'">Order →</a></figcaption>');
+  f.querySelector('img').addEventListener('error',function(){f.classList.add('broken')});
+  return f;
+}
+var heroGrid=document.getElementById('heroGrid'),ledger=document.getElementById('ledger');
+PRODUCTS.forEach(function(p){heroGrid.appendChild(fig(p,true));ledger.appendChild(fig(p,false));});
+
+var words=['Pickup Fridays','Mount Nebo WV','Custom Cakes','Cookie Cakes','Pepperoni Rolls','Printed Sugar Cookies','Cake Pops','Book 2 Weeks Ahead'];
+var track=document.getElementById('marquee');
+track.innerHTML=words.concat(words).map(function(w){return '<span>'+w+'</span>'}).join('');
+
+(function(){
+  var now=new Date(),d=new Date(now);d.setHours(0,0,0,0);
+  var add=(5-d.getDay()+7)%7; if(add===0&&now.getHours()>=17)add=7;
+  var fri=new Date(d);fri.setDate(d.getDate()+add);
+  var days=Math.round((fri-d)/86400000);
+  var label=fri.toLocaleDateString('en-US',{month:'long',day:'numeric'});
+  document.getElementById('countdown').innerHTML = days===0
+    ? 'today is <b>pickup Friday</b> — see you at the counter!'
+    : 'next pickup Friday is <b>'+label+'</b> — '+(days===1?'tomorrow!':days+' days out')+' · book 2 weeks ahead for yours';
+})();
+</script>
+</body>
+</html>
